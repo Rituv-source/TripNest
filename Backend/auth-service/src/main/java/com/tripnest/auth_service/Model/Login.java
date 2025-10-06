@@ -9,9 +9,9 @@ import jakarta.persistence.Table;
 @Table(name = "login")
 public class Login {
     @Id
-    @Column(name = "emailid")
+    @Column(name = "emailid",nullable = false)
     private String emailid;
-    @Column(name = "password")
+    @Column(name = "password",nullable = false)
     private String password;
     public String getEmailid() {
         return emailid;
