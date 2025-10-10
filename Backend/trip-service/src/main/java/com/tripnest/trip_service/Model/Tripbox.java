@@ -3,6 +3,7 @@ package com.tripnest.trip_service.Model;
 import jakarta.persistence.*;
 
 import java.sql.Date;
+import java.util.*;
 
 @Entity
 @Table(name = "tripbox")
@@ -24,7 +25,7 @@ public class Tripbox {
     public Tripbox() {
 
     }
-    public Tripbox(Login login, String Title, Date Starting_Date, Date Ending_Date, String Location_Name, Double coverLat, Double coverLng,Stop stop) {
+    public Tripbox(Login login, String Title, Date Starting_Date, Date Ending_Date, String Location_Name, Double coverLat, Double coverLng,List<Stop> stop) {
         this.login = login;
         this.Title = Title;
         this.Starting_Date = Starting_Date;
